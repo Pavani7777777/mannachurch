@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vizag Manna Church</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Vizag Manna Church</h1>
+    <p>The place where people are valued, not numbered</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#ministries">Ministries</a>
+    <a href="#events">Events</a>
+    <a href="#media">Sermons</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Manna church is a place where people are valued, not numbered. Just like Jesus who loved immeasurably, we are known as Manna Family — a true home.</p>
+    <img src="images/image1.jpg" alt="Church Image" style="max-width:800px; width:100%;">
+  </section>
+
+  <section id="services">
+    <h2>Service Times & Location</h2>
+    <ul>
+      <li>Sunday Worship: 1st Service [7:00 AM]</li>
+      <li>Sunday Worship: 2nd Service [10:00 AM]</li>
+      <li>Youth Meeting & Sunday Night Church: [6:00 PM]</li>
+      <li>Friday Manna: Friday [6:30 PM]</li>
+      <li>Symbols Gathering: Saturday [8:00 PM]</li>
+      <li>Location: Manna Church, Srinagar, Gajuwaka, Vizag, Andhra Pradesh</li>
+    </ul>
+    <img src="images/image2.jpg" alt="Church Image" style="max-width:800px; width:100%;">
+  </section>
+
+  <section id="ministries">
+    <h2>Ministries & Outreach</h2>
+    <img src="images/image3.jpg" alt="Ministry Image 1" style="max-width:400px; width:100%;">
+    <img src="images/image4.jpg" alt="Ministry Image 2" style="max-width:400px; width:100%;">
+    <img src="images/image5.jpg" alt="Ministry Image 3" style="max-width:400px; width:100%;">
+    <img src="images/image7.jpg" alt="Ministry Image 4" style="max-width:400px; width:100%;">
+    <img src="images/image8.jpg" alt="Ministry Image 5" style="max-width:800px; width:100%;">
+  </section>
+
+  <section id="events">
+    <h2>Upcoming Events</h2>
+    <ul>
+      <li>All Night Prayer, 08:00 PM - 4:00 AM, 11/08/2025</li>
+    </ul>
+    <img src="images/image6.jpg" alt="Event Image" style="max-width:800px; width:100%;">
+  </section>
+
+  <section id="media">
+    <h2>Media Gallery</h2>
+
+    <!-- Prayer Cells -->
+    <h4>Prayer Cells</h4>
+    <div class="slideshow-container prayer-slides">
+      <div class="mySlide"><img src="images/prayercell1.jpg" alt="Prayer Image 1"></div>
+      <div class="mySlide"><img src="images/prayercell2.jpg" alt="Prayer Image 2"></div>
+      <div class="mySlide"><img src="images/prayercell3.jpg" alt="Prayer Image 3"></div>
+      <div class="mySlide"><img src="images/prayercell4.jpg" alt="Prayer Image 4"></div>
+      <div class="mySlide"><img src="images/prayercell5.jpg" alt="Prayer Image 5"></div>
+    </div>
+    <div class="dots prayer-dots">
+      <span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+    </div>
+
+    <!-- Watering Service -->
+    <h4>Watering Service</h4>
+    <div class="slideshow-container water-slides">
+      <div class="mySlide"><img src="images/water1.jpg" alt="Watering Image 1"></div>
+      <div class="mySlide"><img src="images/water2.jpg" alt="Watering Image 2"></div>
+      <div class="mySlide"><img src="images/water3.jpg" alt="Watering Image 3"></div>
+      <div class="mySlide"><img src="images/water4.jpg" alt="Watering Image 4"></div>
+      <div class="mySlide"><img src="images/water5.jpg" alt="Watering Image 5"></div>
+      <div class="mySlide"><img src="images/water6.jpg" alt="Watering Image 6"></div>
+    </div>
+    <div class="dots water-dots">
+      <span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
+    </div>
+
+    <!-- Women Warriors -->
+    <h4>Women Warriors</h4>
+    <div class="slideshow-container women-slides">
+      <div class="mySlide"><img src="images/girls1.jpg" alt="Women Warriors Image 1"></div>
+      <div class="mySlide"><img src="images/girls2.jpg" alt="Women Warriors Image 2"></div>
+    </div>
+    <div class="dots women-dots">
+      <span class="dot"></span><span class="dot"></span>
+    </div>
+
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Phone: 7386077772</p>
+    <p>Follow us on: Facebook - Manna Church Vizag</p>
+    <p>Follow us on: Instagram - vizagmanna</p>
+  </section>
+
+  <footer>
+    <p>&copy; 1984 Vizag Manna Church. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function initSlideshow(slidesClass, dotsClass) {
+      let index = 0;
+      const slides = document.querySelectorAll(`.${slidesClass} .mySlide`);
+      const dots = document.querySelectorAll(`.${dotsClass} .dot`);
+
+      function showSlide() {
+        slides.forEach(s => s.style.display = "none");
+        dots.forEach(d => d.classList.remove("active"));
+
+        index++;
+        if (index > slides.length) index = 1;
+        
+        slides[index - 1].style.display = "block";
+        dots[index - 1].classList.add("active");
+
+        setTimeout(showSlide, 3000);
+      }
+      showSlide();
+    }
+
+    initSlideshow("prayer-slides", "prayer-dots");
+    initSlideshow("water-slides", "water-dots");
+    initSlideshow("women-slides", "women-dots");
+  </script>
+
+</body>
+</html>
